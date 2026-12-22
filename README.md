@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi I'm Rishat👋
+Junior Backend Developer from Almaty, Kazakhstan.
+2nd-year Information Systems student at Satbayev University.
 
-<!--
-**RapukovR/RapukovR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
+- **Languages:** Java, C++, Python, JavaScript, SQL
+- **Backend:** Node.js, Express, FastAPI, Spring Boot, REST API
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, Docker, Postman
 
-Here are some ideas to get you started:
+## Currently working on
+- Library API (Node.js, Express, MySQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contacts
+- Email: rapukov2007@gmail.com
+- Telegram: [@Rriishatt](https://t.me/Rriishatt)
+- Phone: +7 778 9997190
